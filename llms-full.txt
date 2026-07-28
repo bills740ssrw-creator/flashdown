@@ -1,0 +1,74 @@
+# Flashdown — Full Site Content for AI
+
+## Site Overview
+
+**URL:** https://flashdown.co.in
+**Description:** Convert PDF, DOCX & TXT to clean Markdown (.md) instantly. Free, browser-based, nothing uploaded, no signup required.
+
+Flashdown is a privacy-first document conversion tool that runs entirely in your web browser using JavaScript. Unlike most online converters that require file uploads to a server, Flashdown keeps your documents on your machine — parsing, extracting, and converting everything locally.
+
+---
+
+## Homepage Content
+
+### Hero Section
+
+**Title:** Free PDF to MD, DOCX & TXT Markdown Converter
+
+**Trust badges:** Instant | Private by design | Free, no signup
+
+**Call to action:** Drop a file to convert it to Markdown
+
+### How it works
+
+1. Choose a file — Drag it in, or click the IN pane to browse
+2. Your browser reads it — Parsing happens locally, nothing is transmitted
+3. Markdown comes out — Copy it or download the .md file directly
+
+The entire conversion runs in your browser tab using JavaScript. There's no backend receiving your document — which also means it works offline once the page has loaded, and it's free to run at any scale.
+
+### Supported Formats
+
+**PDF to Markdown** — Extracts real text from the page with layout, headings, and line breaks preserved as clean .md output.
+
+**DOCX to Markdown** — Reads Word's actual structure — headings, bold, italics, links, and lists map straight to Markdown syntax.
+
+**TXT to Markdown** — Cleans up spacing and line breaks so plain notes read like proper Markdown, not a wall of text.
+
+### FAQ
+
+**Is there a file size limit?**
+Only what your browser's memory allows — typically fine well past 50MB. Very large scanned PDFs may take a few seconds longer.
+
+**Will scanned (image-only) PDFs work?**
+Not yet. Flashdown extracts existing text layers — it doesn't do OCR on scanned images. That's on the roadmap.
+
+**Does it keep tables and images?**
+DOCX tables convert to Markdown tables. Images are referenced but not embedded, since Markdown can't carry binary data inline.
+
+**Is my document stored anywhere?**
+No. There's no server in the loop, so there's nothing to store. Close the tab and it's gone.
+
+**Does this work for PDF to MD, DOCX to MD, and TXT to MD?**
+Yes — Flashdown converts PDF, DOCX, and TXT files to clean .md (Markdown) format, entirely in your browser.
+
+---
+
+## Technical Details
+
+### Dependencies
+
+- **PDF.js** (3.11.174) — PDF text layer extraction
+- **Mammoth.js** (1.6.0) — DOCX XML structure parsing
+- **Turndown** (7.1.2) — HTML to Markdown conversion
+- **Marked** (9.1.6) — Markdown preview rendering
+
+All libraries loaded from Cloudflare CDN. Google Fonts (JetBrains Mono, Source Serif 4) loaded from Google Fonts API.
+
+### Analytics
+
+Google Analytics 4 (G-8RKNSZ2D1G) — anonymous page view tracking only. No personal data collected.
+
+### Repository
+
+Open source under MIT license: https://github.com/bills740ssrw-creator/flashdown

@@ -1,0 +1,42 @@
+# Flashdown — PDF, DOCX & TXT to Markdown Converter
+
+> Convert any document to clean Markdown (.md) instantly in your browser. No upload, no signup, private by design.
+
+## Core pages
+
+- [Homepage](https://flashdown.co.in/) — Drag-and-drop converter for PDF, DOCX, TXT → .md
+- [Blog](https://flashdown.co.in/blog/) — Guides and articles about document conversion
+- [How to Convert PDF to Markdown Without Uploading](https://flashdown.co.in/blog/convert-pdf-to-markdown-without-uploading.html) — Privacy-focused PDF to MD conversion guide
+- [Privacy & Terms](https://flashdown.co.in/legal.html) — Privacy Policy and Terms of Use
+
+## What Flashdown does
+
+Flashdown is a browser-based file converter that runs entirely client-side. Drop a PDF, DOCX, or TXT file and get clean Markdown output. Your files never leave your machine — all processing happens locally via JavaScript.
+
+### Supported conversions
+
+- **PDF to Markdown** — Extracts text layer via PDF.js, preserves headings, lists, layout
+- **DOCX to Markdown** — Reads Word XML structure via Mammoth, preserves bold, italics, links, tables
+- **TXT to Markdown** — Cleans spacing and line breaks into proper .md format
+
+### Key features
+
+- 100% browser-based — no server, no upload
+- Works offline after page loads
+- Free, no signup, no file size limits (browser memory permitting)
+- No tracking, no accounts, no data retention
+- Open source on GitHub
+
+### Limitations
+
+- Scanned/image-only PDFs (no text layer) not supported yet — OCR is on the roadmap
+- Complex multi-column PDF layouts may produce imperfect results
+- First page load requires ~3MB PDF.js download
+
+### Technical stack
+
+- PDF.js for PDF text extraction
+- Mammoth.js for DOCX parsing
+- Turndown for HTML-to-Markdown conversion
+- Marked for Markdown preview rendering
+- Vanilla JavaScript, no framework

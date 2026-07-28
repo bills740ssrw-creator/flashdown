@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Convert PDF to Markdown Without Uploading to a Server — Flashdown</title>
+<meta name="description" content="Convert PDF to Markdown privately without uploading files to any server. Flashdown runs entirely in your browser. Free, offline-capable, no signup needed.">
+<meta property="og:title" content="How to Convert PDF to Markdown Without Uploading to a Server">
+<meta property="og:description" content="Convert PDF to Markdown privately without uploading files to any server. Flashdown runs entirely in your browser.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://flashdown.co.in/blog/convert-pdf-to-markdown-without-uploading.html">
+<meta property="og:image" content="https://flashdown.co.in/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Convert PDF to Markdown Without Uploading to a Server">
+<meta name="twitter:description" content="Convert PDF to Markdown privately without uploading files to any server. Flashdown runs entirely in your browser.">
+<link rel="canonical" href="https://flashdown.co.in/blog/convert-pdf-to-markdown-without-uploading.html">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+<style>
+.article { padding: 48px 28px 100px; max-width: 680px; margin: 0 auto; }
+.article h1 { font-family: var(--mono); font-size: clamp(26px, 3.6vw, 36px); margin: 0 0 6px; line-height: 1.15; }
+.article .meta { font-family: var(--mono); font-size: 12px; color: var(--ink-faint); margin-bottom: 32px; }
+.article h2 { font-family: var(--mono); font-size: 20px; margin: 40px 0 10px; color: var(--ink); }
+.article h3 { font-family: var(--mono); font-size: 16px; margin: 28px 0 8px; color: var(--ink); }
+.article p, .article li { color: var(--ink-soft); font-size: 16.5px; line-height: 1.75; }
+.article ul, .article ol { padding-left: 1.4em; }
+.article li { margin: 6px 0; }
+.article a { color: var(--amber); }
+.article code { font-family: var(--mono); font-size: 0.88em; background: var(--paper-deep); padding: 0.1em 0.4em; border-radius: 3px; }
+.article .cta-box { background: var(--paper-deep); border: 1px solid var(--rule); border-radius: 8px; padding: 28px 30px; margin: 36px 0; text-align: center; }
+.article .cta-box p { margin: 0 0 12px; color: var(--ink); font-family: var(--mono); font-size: 15px; }
+.article .cta-box .btn { display: inline-block; font-family: var(--mono); font-size: 14px; font-weight: 600; padding: 12px 24px; background: var(--amber); color: var(--ink); text-decoration: none; border-radius: 5px; }
+.article .cta-box .btn:hover { background: #E0A53A; }
+.back-link { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 13px; color: var(--ink-soft); text-decoration: none; margin-bottom: 24px; }
+.back-link:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">
+      <span class="logo-mark">⚡</span><span class="logo-text">Flashdown</span>
+    </div>
+    <nav class="header-nav">
+      <a href="../">Converter</a>
+      <a href="./">Blog</a>
+      <a href="../legal.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+<main class="article">
+  <a href="./" class="back-link">&larr; Back to blog</a>
+  <h1>How to Convert PDF to Markdown Without Uploading to a Server</h1>
+  <p class="meta">July 28, 2026</p>
+
+  <p>If you've ever searched for a "free PDF to Markdown converter," you've probably noticed a pattern: every one of them asks you to upload your file to their server first. For casual documents this might be fine, but what about legal contracts, medical records, confidential reports, or personal notes you'd rather not share with a third party?</p>
+
+  <p>Flashdown takes a different approach: the entire conversion happens in your browser. There is no server, no upload, and no one else sees your file. Here's how it works and why it matters.</p>
+
+  <h2>Why Server-Based PDF to MD Converters Are a Privacy Risk</h2>
+
+  <p>When you upload a PDF to a typical online converter, a few things happen:</p>
+  <ul>
+    <li>Your file is transmitted over the internet to their server</li>
+    <li>It's stored temporarily (or permanently) on that server</li>
+    <li>Their staff may have access to the file</li>
+    <li>You're trusting their privacy policy — which can change</li>
+  </ul>
+
+  <p>Even if a site promises to "delete files after conversion," you have no way to verify that. Your document could be logged, cached, or backed up. For sensitive documents, this is a real concern.</p>
+
+  <h2>How Browser-Based PDF to Markdown Conversion Works</h2>
+
+  <p>Flashdown uses a technology called PDF.js — the same PDF rendering engine Firefox uses to display PDFs natively. When you drop a file onto the converter:</p>
+
+  <ol>
+    <li><strong>Your browser reads the file locally.</strong> The file is opened using JavaScript's File API. It never leaves your device.</li>
+    <li><strong>PDF.js extracts the text layer.</strong> For born-digital PDFs (created by Word, LaTeX, browsers, etc.), the text, headings, and structure are extracted client-side.</li>
+    <li><strong>Turndown converts HTML to Markdown.</strong> The extracted content is transformed into clean .md format using the Turndown library.</li>
+    <li><strong>The result is displayed.</strong> You can copy the Markdown or download it as a .md file.</li>
+  </ol>
+
+  <p>This entire pipeline runs in your browser tab. No data is transmitted, no server processes your file, and when you close the tab, everything is gone.</p>
+
+  <h2>What About DOCX and TXT Files?</h2>
+
+  <p>The same privacy-first approach applies to other formats. For DOCX files, Flashdown uses Mammoth.js to parse Word's XML structure — extracting headings, bold, italics, lists, and tables — then converts it all to Markdown. TXT files get their spacing cleaned up into proper .md format.</p>
+
+  <p>All three conversions (PDF to MD, DOCX to Markdown, TXT to .md) run entirely client-side with zero server interaction.</p>
+
+  <h2>Benefits of Offline PDF to MD Conversion</h2>
+
+  <ul>
+    <li><strong>Privacy:</strong> Your documents never leave your device. No server logs, no data retention, no third-party access.</li>
+    <li><strong>Works offline:</strong> Once Flashdown has loaded, you can disconnect from the internet and still convert files. Great for travel, secure environments, or spotty connectivity.</li>
+    <li><strong>No file size limits:</strong> Since there's no server to enforce upload caps, the only limit is your browser's available memory — typically fine past 50MB.</li>
+    <li><strong>No signup:</strong> No accounts, no email harvesting, no marketing emails. Just drag, drop, and convert.</li>
+  </ul>
+
+  <h2>When Browser-Based Conversion Falls Short</h2>
+
+  <p>The main limitation is <strong>scanned PDFs</strong> (image-only files with no selectable text layer). Flashdown doesn't do OCR yet — that's on the roadmap. If your PDF is a scan of a printed document, you'll need an OCR-capable tool. For born-digital PDFs (exports from Word, Google Docs, LaTeX, browsers), Flashdown handles them well.</p>
+
+  <p>Complex multi-column layouts can also produce mixed results. PDF.js extracts text by reading the internal text layer, which doesn't always preserve reading order perfectly across columns.</p>
+
+  <h2>Try It</h2>
+
+  <div class="cta-box">
+    <p>Convert a PDF, DOCX, or TXT file to Markdown right now — nothing uploaded, no signup.</p>
+    <a href="../" class="btn">Go to Flashdown &rarr;</a>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>Is it really free?</h3>
+  <p>Yes. Flashdown is completely free with no hidden limits. There's no server to charge for, no conversion caps, and no premium tier. The only cost is downloading the libraries once (about 3MB for PDF.js).</p>
+
+  <h3>Can I convert PDF to MD on my phone?</h3>
+  <p>Yes. Flashdown works in any modern browser, including Chrome, Safari, and Firefox on mobile. The drop zone supports both drag-and-drop and tap-to-browse.</p>
+
+  <h3>Does it work for large PDFs?</h3>
+  <p>PDFs up to 50MB typically work fine. Very large files may take longer depending on your device's memory and CPU. Since everything is local, performance depends on your hardware.</p>
+
+  <h3>How is this different from iLovePDF or CloudConvert?</h3>
+  <p>Those services process files on their servers. Flashdown processes everything in your browser. Your files stay on your machine — no upload, no server-side storage, no privacy trade-off.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="logo-mark">⚡</span>
+    <p>Flashdown — built for people who'd rather write in plain text.</p>
+    <a href="../legal.html" class="footer-legal">Privacy &amp; Terms</a>
+  </div>
+</footer>
+</body>
+</html>
