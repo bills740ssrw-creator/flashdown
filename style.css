@@ -321,6 +321,8 @@ details p { color: var(--ink-soft); margin: 12px 0 4px; font-size: 15.5px; max-w
 .footer-inner p { margin: 0; }
 .footer-legal { margin-left: auto; color: var(--ink-soft); text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 10px; border: 1px solid var(--rule); border-radius: 5px; transition: color .15s, border-color .15s; }
 .footer-legal:hover { color: var(--ink); border-color: var(--amber); }
+.footer-badge { display: inline-flex; align-items: center; opacity: 0.75; transition: opacity .15s; margin: 0 12px; }
+.footer-badge:hover { opacity: 1; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 860px) {
