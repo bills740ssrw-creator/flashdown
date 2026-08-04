@@ -8,6 +8,7 @@
 - [Blog](https://flashdown.co.in/blog/) — Guides and articles about document conversion
 - [How to Convert PDF to Markdown Without Uploading](https://flashdown.co.in/blog/convert-pdf-to-markdown-without-uploading.html) — Privacy-focused PDF to MD conversion guide
 - [Privacy & Terms](https://flashdown.co.in/legal.html) — Privacy Policy and Terms of Use
+- [API](https://flashdown.co.in/api.html) — Flashdown Conversion API docs (api.flashdown.co.in) — server-side PDF/DOCX/TXT → Markdown over HTTP with API-key auth
 
 ## What Flashdown does
 
