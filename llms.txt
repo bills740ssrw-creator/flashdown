@@ -12,7 +12,9 @@
 - [Best PDF to Markdown Converters Compared](https://flashdown.co.in/blog/best-pdf-to-markdown-converters.html) — Comparison of free PDF to Markdown converters
 - [Markdown vs Word vs PDF](https://flashdown.co.in/blog/markdown-vs-word-vs-pdf.html) — When to use each document format
 - [How to Convert PDF to Markdown Without Uploading](https://flashdown.co.in/blog/convert-pdf-to-markdown-without-uploading.html) — Privacy-focused PDF to MD conversion guide
-- [Privacy & Terms](https://flashdown.co.in/legal.html) — Privacy Policy and Terms of Use
+- [About](https://flashdown.co.in/about.html) — About Flashdown and who operates it
+- [Contact](https://flashdown.co.in/contact.html) — Email contact for support, feedback, and questions
+- [Privacy & Terms](https://flashdown.co.in/legal.html) — Privacy Policy (analytics, cookies, advertising) and Terms of Use
 - [API](https://flashdown.co.in/api.html) — Flashdown Conversion API docs (api.flashdown.co.in) — server-side PDF/DOCX/TXT → Markdown over HTTP with API-key auth
 
 ## What Flashdown does
@@ -30,7 +32,7 @@ Flashdown is a browser-based file converter that runs entirely client-side. Drop
 - 100% browser-based — no server, no upload
 - Works offline after page loads
 - Free, no signup, no file size limits (browser memory permitting)
-- No tracking, no accounts, no data retention
+- No accounts, no storage of converted files; cookie-based Google Analytics 4 usage stats (see Privacy Policy)
 - Open source on GitHub
 
 ### Limitations

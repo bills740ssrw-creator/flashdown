@@ -67,7 +67,7 @@ All libraries loaded from Cloudflare CDN. Google Fonts (JetBrains Mono, Source S
 
 ### Analytics
 
-Google Analytics 4 (G-8RKNSZ2D1G) — anonymous page view tracking only. No personal data collected.
+Google Analytics 4 (G-8RKNSZ2D1G) — cookie-based usage analytics (pages visited, device and browser type, approximate location, interactions). See the Privacy Policy (https://flashdown.co.in/legal.html) for details and opt-out options. The site may also display Google AdSense advertising; see the Privacy Policy for ad-cookie disclosures.
 
 ### Repository
 

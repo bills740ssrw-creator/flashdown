@@ -379,6 +379,13 @@ details p { color: var(--ink-soft); margin: 12px 0 4px; font-size: 15.5px; max-w
   .logo-mark { transform: rotate(12deg); }
 }
 
+@media (max-width: 700px) {
+  .header-inner { height: auto; min-height: 64px; padding-top: 10px; padding-bottom: 10px; gap: 8px 16px; flex-wrap: wrap; }
+  .header-nav { gap: 8px 14px; font-size: 12.5px; flex-wrap: wrap; justify-content: flex-end; }
+  .article .cta-box .btn { max-width: 100%; word-break: break-word; }
+  .footer-links { gap: 6px 12px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
