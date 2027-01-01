@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PDF to Markdown Converter — Free, Private, No Upload | Flashdown</title>
-<meta name="description" content="Convert PDF to Markdown (.md) free in your browser. Headings, lists and text preserved. No upload, no signup — drop your PDF and get clean Markdown in seconds.">
+<meta name="description" content="Convert PDF to Markdown (.md) free in your browser. Headings, paragraphs and lists preserved; no upload, no signup — drop your PDF and get clean Markdown.">
+<meta name="keywords" content="pdf to markdown, convert pdf to markdown, pdf to md, pdf to markdown converter, pdf to markdown free, pdf to markdown without uploading, private pdf to markdown, pdf to markdown online">
 <meta name="robots" content="index, follow">
 <meta property="og:title" content="PDF to Markdown Converter — Free, Private, No Upload">
 <meta property="og:description" content="Convert PDF to Markdown (.md) free in your browser. No upload, no signup — drop your PDF and get clean Markdown in seconds.">
@@ -54,7 +55,15 @@
       "name": "Does PDF to Markdown keep headings and lists?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Flashdown extracts the text layer and converts headings, paragraphs, lists, and links into clean Markdown syntax."
+        "text": "Yes. Flashdown extracts the text layer and converts headings, paragraphs, and lists into clean Markdown syntax."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does PDF to Markdown preserve links?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Flashdown works from the PDF's text layer, so hyperlinks stored as PDF link annotations are not carried over — you'll need to re-add them in Markdown. Links in Word (.docx) files are preserved when converting DOCX to Markdown."
       }
     },
     {
@@ -127,11 +136,11 @@
   <p>Flashdown reads the PDF's internal text layer and turns it into Markdown structure:</p>
   <ul>
     <li>Headings and paragraphs</li>
-    <li>Ordered and unordered lists</li>
-    <li>Links</li>
-    <li>Basic emphasis and line breaks</li>
+    <li>Ordered and unordered lists (detected from bullets and numbering)</li>
+    <li>Line and paragraph breaks, with <code>---</code> between pages</li>
     <li>Clean, plain-text output ready for any Markdown editor</li>
   </ul>
+  <p><strong>Not preserved:</strong> PDF hyperlinks (link annotations), bold/italic styling, tables, and images are not carried over — the converter works from the PDF's text layer. If you need links kept, convert from Word with <a href="docx-to-markdown.html">DOCX to Markdown</a> instead.</p>
   <p>The result is a portable <code>.md</code> file that works in Obsidian, Notion, GitHub, VS Code, static site generators, and documentation tools.</p>
 
   <h2>Why convert PDF to Markdown?</h2>
@@ -175,7 +184,9 @@
   <h3>Can I convert a scanned PDF to Markdown?</h3>
   <p>Not yet. Flashdown extracts only an existing text layer, so image-only scans need OCR first. Born-digital PDFs exported from Word, Google Docs, LaTeX, or browsers convert well.</p>
   <h3>Does PDF to Markdown keep headings and lists?</h3>
-  <p>Yes. Flashdown extracts the text layer and converts headings, paragraphs, lists, and links into clean Markdown syntax.</p>
+  <p>Yes. Flashdown extracts the text layer and converts headings, paragraphs, and lists into clean Markdown syntax.</p>
+  <h3>Does PDF to Markdown preserve links?</h3>
+  <p>No. Flashdown works from the PDF's text layer, so hyperlinks stored as PDF link annotations are not carried over — you'll need to re-add them in Markdown. Links in Word (<code>.docx</code>) files are preserved when converting <a href="docx-to-markdown.html">DOCX to Markdown</a>.</p>
   <h3>Is there a file size limit for PDF to Markdown conversion?</h3>
   <p>The only limit is your browser's available memory — typically fine well past 50MB. Very large or complex PDFs take longer to process locally.</p>
 
