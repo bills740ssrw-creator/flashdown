@@ -112,6 +112,7 @@
   copyBtn.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(currentMarkdown);
+      if (typeof gtag === 'function') gtag('event', 'copy_markdown');
       copyBtn.textContent = 'Copied \u2713';
       showToast('Markdown copied to clipboard.', 'success', 2200);
       setTimeout(() => (copyBtn.textContent = 'Copy Markdown'), 1600);
@@ -121,6 +122,7 @@
   });
 
   downloadBtn.addEventListener('click', () => {
+    if (typeof gtag === 'function') gtag('event', 'download_markdown');
     const blob = new Blob([currentMarkdown], { type: 'text/markdown' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
